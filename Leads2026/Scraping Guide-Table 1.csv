@@ -1,0 +1,33 @@
+🔍 HOW TO FIND 200 REAL LEADS — Step-by-Step Scraping Guide,,,,
+,,,,
+STEP 1,"TOOL: Outscraper (A cold outreach email template — personalized for your AI chatbot / WhatsApp / landing page services
+A Google Maps scraping workflow using Apify or Outscraper to find real local businesses
+A prompt for ChatGPT/Codex to help you write personalized emails once you have real leads
+A lead tracker spreadsheet to manage your 200 leads
+)",,,
+,Go to outscraper.com → Google Maps Scraper → Enter: [Business Category] + [City] → Filter: 'No Website' → Export CSV → Paste into Lead Tracker,,,
+,,,,
+STEP 2,TOOL: Apify Google Maps Scraper,,,
+,Go to apify.com → Search 'Google Maps Scraper' → Set query: 'restaurants in Pune without website' → Run actor → Download results as CSV,,,
+,,,,
+STEP 3,TOOL: D7 Lead Finder (d7leadfinder.com),,,
+,Search by business type + city → Filter for businesses with no website → Export with phone + email → Import to Lead Tracker sheet,,,
+,,,,
+STEP 4,TOOL: Justdial / Sulekha (Manual),,,
+,Search category in your city → Open each listing → Check if they have a website link → Note phone number → Add to tracker manually,,,
+,,,,
+STEP 5,VERIFY LEADS,,,
+,Google each business name → Confirm they are active → Check if they really have no website → Only reach out to verified active businesses,,,
+,,,,
+STEP 6,CHATGPT PROMPT TO PERSONALISE EMAILS,,,
+,"Use this prompt in ChatGPT:
+""I am reaching out to [Business Name], a [category] in [City]. They have no website. I offer: AI chatbots, WhatsApp Business setup, Google Profile, Landing Pages. Write a personalised 150-word cold email that mentions their specific business type and explains how my services would help them get more customers. Friendly, not salesy. End with a soft CTA.""",,,
+,,,,
+BEST CATEGORIES,Focus on these first,,,
+,Restaurants · Salons · Gyms · Coaching Centers · Photographers · Event Planners · Boutiques · Travel Agents · CA Firms · Real Estate Agents · Clinics · Logistics,,,
+,,,,
+INDIA-SPECIFIC SOURCES,Where to find Indian leads,,,
+,Google Maps · Justdial.com · Sulekha.com · Indiamart.com · Tradeindia.com · Facebook Marketplace · Local WhatsApp groups,,,
+,,,,
+INTERNATIONAL SOURCES,For foreign leads,,,
+,Google Maps (any city) · Yelp.com · Yellow Pages USA/UK · Bark.com · Thumbtack.com · Houzz.com,,,
