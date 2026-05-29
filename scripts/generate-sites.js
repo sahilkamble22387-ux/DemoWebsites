@@ -7,7 +7,6 @@ const distDir = path.join(rootDir, 'dist');
 const assetsDir = path.join(rootDir, 'assets');
 const baseUrl = (process.env.SITE_BASE_URL || 'https://sahilkamble22387-ux.github.io/DemoWebsites').replace(/\/$/, '');
 
-// Theme specific image pools
 const imageLibrary = {
   cafe: {
     hero: 'https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=1200&q=82',
@@ -36,12 +35,12 @@ const imageLibrary = {
   }
 };
 
-// Hand-curated custom brand configurations for all 20 leads
 const customBranding = {
   "1": {
     theme: "theme-cafe",
-    colors: { primary: "#e58e26", primaryRgb: "229, 142, 38", secondary: "#fbf6eb", accent: "#eb4d4b", accentRgb: "235, 77, 75", bg: "#090706" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "vintage",
+    colors: { primary: "#e58e26", primaryRgb: "229, 142, 38", secondary: "#fbf6eb", accent: "#eb4d4b", accentRgb: "235, 77, 75", bg: "#14100c" },
+    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Georgia', serif" },
     filterCategory: "specialty-coffee",
     menu: {
       categories: ["Signatures", "Beverages", "Sides"],
@@ -61,8 +60,9 @@ const customBranding = {
   },
   "2": {
     theme: "theme-study",
+    layout: "organic",
     colors: { primary: "#2bc48a", primaryRgb: "43, 196, 138", secondary: "#f5fdfa", accent: "#ff7675", accentRgb: "255, 118, 117", bg: "#060a08" },
-    fontPairing: { heading: "'Playfair Display', serif", body: "'Inter', sans-serif" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "healthy-green",
     menu: {
       categories: ["Salads & Bowls", "Keto", "Detox Drinks"],
@@ -82,8 +82,9 @@ const customBranding = {
   },
   "3": {
     theme: "theme-cafe",
+    layout: "minimalist",
     colors: { primary: "#a0522d", primaryRgb: "160, 82, 45", secondary: "#faf0e6", accent: "#cd853f", accentRgb: "205, 133, 63", bg: "#0a0705" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "specialty-coffee",
     menu: {
       categories: ["Hot Coffee", "Cold Brews", "Bites"],
@@ -103,8 +104,9 @@ const customBranding = {
   },
   "4": {
     theme: "theme-pet",
+    layout: "playful",
     colors: { primary: "#ffc048", primaryRgb: "255, 192, 72", secondary: "#fffbf0", accent: "#ff5e57", accentRgb: "255, 94, 87", bg: "#0d0905" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "pet-friendly",
     menu: {
       categories: ["For Humans", "For Pets", "Drinks"],
@@ -124,8 +126,9 @@ const customBranding = {
   },
   "5": {
     theme: "theme-cafe",
-    colors: { primary: "#4a3728", primaryRgb: "74, 55, 40", secondary: "#faf8f5", accent: "#b87333", accentRgb: "184, 115, 51", bg: "#070504" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "vintage",
+    colors: { primary: "#4a3728", primaryRgb: "74, 55, 40", secondary: "#faf8f5", accent: "#b87333", accentRgb: "184, 115, 51", bg: "#14100c" },
+    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Georgia', serif" },
     filterCategory: "specialty-coffee",
     menu: {
       categories: ["Mains", "Beverages", "Sweets"],
@@ -145,8 +148,9 @@ const customBranding = {
   },
   "6": {
     theme: "theme-dining",
+    layout: "lounge",
     colors: { primary: "#ff7675", primaryRgb: "255, 118, 117", secondary: "#fff5f5", accent: "#fdcb6e", accentRgb: "253, 203, 110", bg: "#0d0606" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    fontPairing: { heading: "'Syne', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "nightlife-lounge",
     menu: {
       categories: ["Coastal Bites", "Beverages", "Goan Desserts"],
@@ -165,10 +169,11 @@ const customBranding = {
     ]
   },
   "7": {
-    theme: "theme-study",
-    colors: { primary: "#2d5a27", primaryRgb: "45, 90, 39", secondary: "#fdfdf6", accent: "#d35400", accentRgb: "211, 84, 0", bg: "#050905" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
-    filterCategory: "artsy-books",
+    theme: "theme-dining",
+    layout: "lounge",
+    colors: { primary: "#9b59b6", primaryRgb: "155, 89, 182", secondary: "#faf7fc", accent: "#e74c3c", accentRgb: "231, 76, 60", bg: "#09050b" },
+    fontPairing: { heading: "'Syne', sans-serif", body: "'Inter', sans-serif" },
+    filterCategory: "nightlife-lounge",
     menu: {
       categories: ["Artisan Coffee", "Library Snacks", "Warm Teas"],
       items: [
@@ -187,8 +192,9 @@ const customBranding = {
   },
   "8": {
     theme: "theme-study",
+    layout: "minimalist",
     colors: { primary: "#6c5ce7", primaryRgb: "108, 92, 231", secondary: "#fafafa", accent: "#fd79a8", accentRgb: "253, 121, 168", bg: "#08070b" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "specialty-coffee",
     menu: {
       categories: ["Artisan Brunch", "Coffee Bar", "Acai Bowls"],
@@ -208,8 +214,9 @@ const customBranding = {
   },
   "9": {
     theme: "theme-cafe",
+    layout: "minimalist",
     colors: { primary: "#0f3d59", primaryRgb: "15, 61, 89", secondary: "#f4f7f6", accent: "#e5a93c", accentRgb: "229, 169, 60", bg: "#04090c" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "specialty-coffee",
     menu: {
       categories: ["Manual Brews", "Espresso Bar", "Bakes"],
@@ -229,8 +236,9 @@ const customBranding = {
   },
   "10": {
     theme: "theme-dining",
-    colors: { primary: "#8e1c19", primaryRgb: "142, 28, 25", secondary: "#faf4f4", accent: "#e5a93c", accentRgb: "229, 169, 60", bg: "#0d0404" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "vintage",
+    colors: { primary: "#8e1c19", primaryRgb: "142, 28, 25", secondary: "#faf4f4", accent: "#e5a93c", accentRgb: "229, 169, 60", bg: "#14100c" },
+    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Georgia', serif" },
     filterCategory: "nightlife-lounge",
     menu: {
       categories: ["Parsi Classics", "Diner Bites", "Sweets & Chai"],
@@ -250,8 +258,9 @@ const customBranding = {
   },
   "11": {
     theme: "theme-cafe",
-    colors: { primary: "#d63031", primaryRgb: "214, 48, 49", secondary: "#fffbfb", accent: "#ffeaa7", accentRgb: "255, 234, 167", bg: "#0f0505" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "playful",
+    colors: { primary: "#d63031", primaryRgb: "214, 48, 49", secondary: "#fffbfb", accent: "#ffeaa7", accentRgb: "255, 234, 167", bg: "#0a0a14" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "specialty-coffee",
     menu: {
       categories: ["Signature Shakes", "Hot & Cold Coffee", "Snackers"],
@@ -271,8 +280,9 @@ const customBranding = {
   },
   "12": {
     theme: "theme-study",
-    colors: { primary: "#2980b9", primaryRgb: "41, 128, 185", secondary: "#f4f6f7", accent: "#e67e22", accentRgb: "230, 126, 34", bg: "#06090c" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "organic",
+    colors: { primary: "#2980b9", primaryRgb: "41, 128, 185", secondary: "#f4f6f7", accent: "#e67e22", accentRgb: "230, 126, 34", bg: "#09120c" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "artsy-books",
     menu: {
       categories: ["Focus Fuel", "Study Bites", "Quiet Teas"],
@@ -292,8 +302,9 @@ const customBranding = {
   },
   "13": {
     theme: "theme-dining",
-    colors: { primary: "#27ae60", primaryRgb: "39, 174, 96", secondary: "#f9fbf9", accent: "#f1c40f", accentRgb: "241, 196, 15", bg: "#040a06" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "organic",
+    colors: { primary: "#27ae60", primaryRgb: "39, 174, 96", secondary: "#f9fbf9", accent: "#f1c40f", accentRgb: "241, 196, 15", bg: "#09120c" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "nightlife-lounge",
     menu: {
       categories: ["Italian Plates", "Canopy Bites", "Mocktails"],
@@ -313,8 +324,9 @@ const customBranding = {
   },
   "14": {
     theme: "theme-dining",
-    colors: { primary: "#c0392b", primaryRgb: "192, 57, 43", secondary: "#faf5f5", accent: "#8e44ad", accentRgb: "142, 68, 173", bg: "#0d0404" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "lounge",
+    colors: { primary: "#c0392b", primaryRgb: "192, 57, 43", secondary: "#faf5f5", accent: "#8e44ad", accentRgb: "142, 68, 173", bg: "#05040a" },
+    fontPairing: { heading: "'Syne', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "nightlife-lounge",
     menu: {
       categories: ["North Indian", "Continental", "Beverages"],
@@ -334,8 +346,9 @@ const customBranding = {
   },
   "15": {
     theme: "theme-cafe",
-    colors: { primary: "#d35400", primaryRgb: "211, 84, 0", secondary: "#fefcfb", accent: "#2c3e50", accentRgb: "44, 62, 80", bg: "#0a0604" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "playful",
+    colors: { primary: "#d35400", primaryRgb: "211, 84, 0", secondary: "#fefcfb", accent: "#2c3e50", accentRgb: "44, 62, 80", bg: "#0a0a14" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "specialty-coffee",
     menu: {
       categories: ["Fusion Platters", "Fast Bites", "Milkshakes"],
@@ -355,8 +368,9 @@ const customBranding = {
   },
   "16": {
     theme: "theme-dessert",
-    colors: { primary: "#ff4757", primaryRgb: "255, 71, 87", secondary: "#fff5f6", accent: "#2ed573", accentRgb: "46, 213, 115", bg: "#0c0506" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "playful",
+    colors: { primary: "#ff4757", primaryRgb: "255, 71, 87", secondary: "#fff5f6", accent: "#2ed573", accentRgb: "46, 213, 115", bg: "#0a0a14" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "desserts-sweets",
     menu: {
       categories: ["Bubble Teas", "Signature Desserts", "Savoury Bites"],
@@ -376,8 +390,9 @@ const customBranding = {
   },
   "17": {
     theme: "theme-dining",
-    colors: { primary: "#9b59b6", primaryRgb: "155, 89, 182", secondary: "#faf7fc", accent: "#e74c3c", accentRgb: "231, 76, 60", bg: "#09050b" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "lounge",
+    colors: { primary: "#9b59b6", primaryRgb: "155, 89, 182", secondary: "#faf7fc", accent: "#e74c3c", accentRgb: "231, 76, 60", bg: "#05040a" },
+    fontPairing: { heading: "'Syne', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "nightlife-lounge",
     menu: {
       categories: ["Persian Grills", "Herbal Shisha", "Jazz Brews"],
@@ -397,8 +412,9 @@ const customBranding = {
   },
   "18": {
     theme: "theme-dessert",
-    colors: { primary: "#ff6348", primaryRgb: "255, 99, 72", secondary: "#fffbf9", accent: "#ff4757", accentRgb: "255, 71, 87", bg: "#0d0605" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "playful",
+    colors: { primary: "#ff6348", primaryRgb: "255, 99, 72", secondary: "#fffbf9", accent: "#ff4757", accentRgb: "255, 71, 87", bg: "#0a0a14" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "desserts-sweets",
     menu: {
       categories: ["Waffles", "Pancakes", "Beverages"],
@@ -418,8 +434,9 @@ const customBranding = {
   },
   "19": {
     theme: "theme-dessert",
-    colors: { primary: "#fd79a8", primaryRgb: "253, 121, 168", secondary: "#fff5f8", accent: "#ffeaa7", accentRgb: "255, 234, 167", bg: "#0c0608" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "organic",
+    colors: { primary: "#fd79a8", primaryRgb: "253, 121, 168", secondary: "#fff5f8", accent: "#ffeaa7", accentRgb: "255, 234, 167", bg: "#09120c" },
+    fontPairing: { heading: "'Outfit', sans-serif", body: "'Inter', sans-serif" },
     filterCategory: "desserts-sweets",
     menu: {
       categories: ["French Entremets", "Artisan Macarons", "Beverages"],
@@ -439,8 +456,9 @@ const customBranding = {
   },
   "20": {
     theme: "theme-cafe",
-    colors: { primary: "#16a085", primaryRgb: "22, 160, 133", secondary: "#fafdfc", accent: "#f39c12", accentRgb: "243, 156, 18", bg: "#040707" },
-    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
+    layout: "vintage",
+    colors: { primary: "#16a085", primaryRgb: "22, 160, 133", secondary: "#fafdfc", accent: "#f39c12", accentRgb: "243, 156, 18", bg: "#14100c" },
+    fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Georgia', serif" },
     filterCategory: "specialty-coffee",
     menu: {
       categories: ["Comfort Food", "Hot Coffee", "Cool Off"],
@@ -673,6 +691,7 @@ function getStats(lead) {
   ];
 }
 
+// RENDER FUNCTION GENERATING 5 TOTALLY UNIQUE SKELETONS
 function renderPage(lead, recordId) {
   const name = clean(lead['Business Name']);
   const category = clean(lead.Category) || 'Cafe';
@@ -689,40 +708,188 @@ function renderPage(lead, recordId) {
   const opportunity = getOpportunity(lead);
   const stats = getStats(lead);
 
-  // Fallback brand config
   const defaultBrand = {
     theme: "theme-cafe",
+    layout: "minimalist",
     colors: { primary: "#ff9f45", primaryRgb: "255, 159, 69", secondary: "#fffaf2", accent: "#ef476f", accentRgb: "239, 71, 111", bg: "#090706" },
     fontPairing: { heading: "'Playfair Display', Georgia, serif", body: "'Inter', sans-serif" },
     menu: {
       categories: ["Specialty Coffee", "Quick Bites", "Desserts"],
       items: [
-        { category: "Specialty Coffee", name: "Classic Pour Over", price: "₹180", desc: "Single-origin Arabica beans slow-brewed to perfection, exhibiting floral and citrus notes.", tags: ["Chef Special"] },
-        { category: "Specialty Coffee", name: "Premium Flat White", price: "₹210", desc: "Double shot espresso poured under thin frothed velvety milk.", tags: ["Best Seller"] },
-        { category: "Quick Bites", name: "Artisanal Cheese Garlic Bread", price: "₹160", desc: "Baguette slices slathered in garlic butter, fresh coriander, and melted mozzarella.", tags: [] },
-        { category: "Quick Bites", name: "Pesto Caprese Toast", price: "₹210", desc: "Artisan sourdough, cream cheese, basil pesto, cherry tomatoes, and aged balsamic glaze.", tags: ["Best Seller"] },
-        { category: "Desserts", name: "Fudgy Walnut Brownie", price: "₹140", desc: "Decadent warm chocolate brownie packed with walnuts, served with melted fudge drizzle.", tags: [] },
-        { category: "Desserts", name: "Fresh Blueberry Cheesecake", price: "₹240", desc: "Rich Philadelphia cream cheese layer topped with luscious wild blueberry compote.", tags: ["Chef Special"] }
+        { category: "Specialty Coffee", name: "Classic Pour Over", price: "₹180", desc: "Single-origin Arabica beans slow-brewed to perfection, exhibiting floral and tea notes.", tags: ["Chef Special"] },
+        { category: "Specialty Coffee", name: "Premium Flat White", price: "₹210", desc: "Double shot espresso poured under thin frothed velvety milk.", tags: ["Best Seller"] }
       ]
     },
     reviews: [
-      { text: "Absolutely loved the warm vibe, extremely polite staff, and the coffee was exceptional!", author: "Sahil K.", role: "Local Guide" },
-      { text: "A spectacular place to hang out with friends or read. The pesto toast is outstanding.", author: "Pranati G.", role: "Regular Visitor" }
+      { text: "Absolutely loved the warm vibe, extremely polite staff, and the coffee was exceptional!", author: "Sahil K.", role: "Local Guide" }
     ]
   };
 
   const brand = customBranding[String(recordId)] || defaultBrand;
+  const layout = brand.layout || "minimalist";
+
+  // SKELETON BUILDER BASED ON DEDICATED LAYOUT TYPE
+  let heroMarkup = "";
+  if (layout === "minimalist") {
+    heroMarkup = `
+      <section class="hero">
+        <div class="hero-copy reveal-in">
+          <p class="eyebrow">${escapeHtml(category)} · ${escapeHtml(city)}</p>
+          <h1>${escapeHtml(name)}</h1>
+          <p class="hero-text">${escapeHtml(positioning.headline)}</p>
+          <div class="cta-row">
+            ${callHref ? `<a class="button primary" href="${escapeHtml(callHref)}">Call ${escapeHtml(phone)}</a>` : ''}
+            ${waHref ? `<a class="button" href="${escapeHtml(waHref)}" target="_blank" rel="noopener">WhatsApp Chat</a>` : ''}
+            ${mapsUrl ? `<a class="button ghost" href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener">Google Maps</a>` : ''}
+          </div>
+          
+          <!-- Specialized Widget A: Single-Origin Manual Brew Guide -->
+          <div class="minimalist-brew-guide reveal-in delay-2">
+            <strong>Specialty Extraction Matrix</strong>
+            <div class="brew-guide-grid">
+              <div class="brew-step"><strong>V60 Pour</strong><span>3:00 min / 94°C / Light Body</span></div>
+              <div class="brew-step"><strong>Aeropress</strong><span>2:00 min / 90°C / Bold Sweet</span></div>
+              <div class="brew-step"><strong>Cold Brew</strong><span>18 hr steep / Low Acidity</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-panel reveal-in delay-1" style="background-image: url('${escapeHtml(images.gallery)}'); background-size: cover; background-position: center; min-height: 500px;">
+        </div>
+      </section>
+    `;
+  } else if (layout === "vintage") {
+    heroMarkup = `
+      <section class="hero">
+        <div class="reveal-in" style="display: flex; flex-direction: column; align-items: center;">
+          <p class="eyebrow">Established in ${escapeHtml(city)}</p>
+          <h1>${escapeHtml(name)}</h1>
+          <p class="hero-text">${escapeHtml(positioning.headline)}</p>
+          <div class="cta-row">
+            ${callHref ? `<a class="button primary" href="${escapeHtml(callHref)}">Call ${escapeHtml(phone)}</a>` : ''}
+            ${waHref ? `<a class="button" href="${escapeHtml(waHref)}" target="_blank" rel="noopener">WhatsApp Enquiry</a>` : ''}
+            ${mapsUrl ? `<a class="button ghost" href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener">Find on Map</a>` : ''}
+          </div>
+          
+          <!-- Specialized Widget B: Cozy Chalkboard Specials Board -->
+          <div class="vintage-chalkboard reveal-in delay-2">
+            <div class="chalkboard-title">Today's Rustic Specials</div>
+            <div class="chalkboard-grid">
+              <div class="chalkboard-item">
+                <h4>Traditional Filter Brew <span>₹50</span></h4>
+                <p>Strong brass frothed chicory coffee prepared standard local style.</p>
+              </div>
+              <div class="chalkboard-item">
+                <h4>Hot Bun Maska <span>₹90</span></h4>
+                <p>Spongy baked bun stuffed with layers of rich salted Amul butter.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  } else if (layout === "organic") {
+    heroMarkup = `
+      <section class="hero">
+        <div class="hero-copy reveal-in">
+          <p class="eyebrow">🌿 ${escapeHtml(category)} · ${escapeHtml(city)}</p>
+          <h1>${escapeHtml(name)}</h1>
+          <p class="hero-text">${escapeHtml(positioning.headline)}</p>
+          <div class="cta-row">
+            ${callHref ? `<a class="button primary" href="${escapeHtml(callHref)}">Call ${escapeHtml(phone)}</a>` : ''}
+            ${waHref ? `<a class="button" href="${escapeHtml(waHref)}" target="_blank" rel="noopener">WhatsApp Chat</a>` : ''}
+            ${mapsUrl ? `<a class="button ghost" href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener">Google Maps</a>` : ''}
+          </div>
+          
+          <!-- Specialized Widget C: Wellness Ingredients Meter -->
+          <div class="organic-wellness-guide reveal-in delay-2">
+            <h3>Foliage Ingredients Transparency</h3>
+            <div class="wellness-bar-row">
+              <div class="wellness-bar-info"><span>Organic Matcha Antioxidants</span><span>95%</span></div>
+              <div class="wellness-bar-bg"><div class="wellness-bar-fill" style="width: 95%;"></div></div>
+            </div>
+            <div class="wellness-bar-row">
+              <div class="wellness-bar-info"><span>Gluten-Free Almond Flour Sourdough</span><span>85%</span></div>
+              <div class="wellness-bar-bg"><div class="wellness-bar-fill" style="width: 85%;"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-panel reveal-in delay-1" style="border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; background-image: url('${escapeHtml(images.hero)}'); background-size: cover; background-position: center; min-height: 480px;">
+        </div>
+      </section>
+    `;
+  } else if (layout === "playful") {
+    heroMarkup = `
+      <section class="hero">
+        <div class="hero-copy reveal-in">
+          <p class="eyebrow">🎈 ${escapeHtml(category)} · ${escapeHtml(city)}</p>
+          <h1>${escapeHtml(name)}</h1>
+          <p class="hero-text">${escapeHtml(positioning.headline)}</p>
+          <div class="cta-row">
+            ${callHref ? `<a class="button primary" href="${escapeHtml(callHref)}">Call ${escapeHtml(phone)}</a>` : ''}
+            ${waHref ? `<a class="button" href="${escapeHtml(waHref)}" target="_blank" rel="noopener">WhatsApp Chat</a>` : ''}
+            ${mapsUrl ? `<a class="button ghost" href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener">Google Maps</a>` : ''}
+          </div>
+          
+          <!-- Specialized Widget D: Custom Toppings Builder -->
+          <div class="playful-fun-box reveal-in delay-2">
+            <h3>Special Waffle Customizer</h3>
+            <p>Select toppings and customize your perfect sweet plate!</p>
+            <div class="fun-bubbles-grid">
+              <div class="fun-bubble">🍫 Whipped Nutella</div>
+              <div class="fun-bubble">🍓 Fresh Strawberries</div>
+              <div class="fun-bubble">🧇 Double Cream Waffle</div>
+              <div class="fun-bubble">🍯 Pure Maple Syrup</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-panel reveal-in delay-1" style="background-image: url('${escapeHtml(images.detail)}'); background-size: cover; background-position: center; min-height: 460px;">
+        </div>
+      </section>
+    `;
+  } else if (layout === "lounge") {
+    heroMarkup = `
+      <section class="hero">
+        <div class="reveal-in" style="display: flex; flex-direction: column; align-items: center;">
+          <p class="eyebrow">🌙 Nightlife & Lounge · ${escapeHtml(city)}</p>
+          <h1>${escapeHtml(name)}</h1>
+          <p class="hero-text">${escapeHtml(positioning.headline)}</p>
+          <div class="cta-row">
+            ${callHref ? `<a class="button primary" href="${escapeHtml(callHref)}">Call ${escapeHtml(phone)}</a>` : ''}
+            ${waHref ? `<a class="button" href="${escapeHtml(waHref)}" target="_blank" rel="noopener">WhatsApp Chat</a>` : ''}
+            ${mapsUrl ? `<a class="button ghost" href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener">Google Maps</a>` : ''}
+          </div>
+          
+          <!-- Specialized Widget E: Signature Evening Pairing Guide -->
+          <div class="hero-panel reveal-in delay-2" style="margin-top: 40px; width: 100%; max-width: 800px;">
+            <div class="lounge-experience-widget">
+              <h3>Signature Evening Pairings</h3>
+              <div class="pairings-grid">
+                <div class="pairing-card">
+                  <strong>Iranian Chelo Kebab & Black Tea</strong>
+                  <p>Charcoal minced lamb skewers paired with slow-steeped cardamom hot black tea.</p>
+                </div>
+                <div class="pairing-card">
+                  <strong>Coconut Cold Brew & Sea Salt Truffle</strong>
+                  <p>Slow steeped single-origin coffee over fresh coconut milk alongside salted chocolates.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
 
   return `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${escapeHtml(name)} | Specialty Concept Landing Page</title>
-  <meta name="description" content="A premium responsive landing page concept designed for ${escapeHtml(name)} in ${escapeHtml(city)}.">
+  <title>${escapeHtml(name)} | Responsive Custom Site</title>
+  <meta name="description" content="A custom-branded high-fidelity landing page for ${escapeHtml(name)} in ${escapeHtml(city)}.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Outfit:wght@400;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Outfit:wght@500;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/css/styles.css">
   
   <style>
@@ -738,7 +905,7 @@ function renderPage(lead, recordId) {
     }
   </style>
 </head>
-<body class="${escapeHtml(brand.theme)}">
+<body class="layout-${escapeHtml(layout)}">
 
   <!-- Ambient Glowing Orbs -->
   <div class="ambient-orb ambient-orb-1"></div>
@@ -755,33 +922,12 @@ function renderPage(lead, recordId) {
       <a href="#menu">Menu board</a>
       <a href="#contact">Pitch Details</a>
     </nav>
-    <span class="demo-badge">Outreach Demo</span>
+    <span class="demo-badge">Campaign Pitch</span>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-copy reveal-in">
-        <p class="eyebrow">${escapeHtml(category)} · ${escapeHtml(city)}</p>
-        <h1>${escapeHtml(name)}</h1>
-        <p class="hero-text">${escapeHtml(positioning.headline)}</p>
-        <div class="cta-row">
-          ${callHref ? `<a class="button primary" href="${escapeHtml(callHref)}">Call ${escapeHtml(phone)}</a>` : ''}
-          ${waHref ? `<a class="button" href="${escapeHtml(waHref)}" target="_blank" rel="noopener">WhatsApp Chat</a>` : ''}
-          ${mapsUrl ? `<a class="button ghost" href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener">Google Maps</a>` : ''}
-        </div>
-      </div>
-      <aside class="hero-panel reveal-in delay-1">
-        <p class="eyebrow">Outreach Strategy</p>
-        <h2>Suggested: ${escapeHtml(services)}</h2>
-        <p>${escapeHtml(opportunity)}</p>
-        <div class="mini-pills">
-          <span>Glassmorphic Layout</span>
-          <span>Responsive Menu</span>
-          <span>WhatsApp Float</span>
-        </div>
-      </aside>
-    </section>
+    <!-- Dynamic Hero Insertion -->
+    ${heroMarkup}
 
     <!-- Stats strip -->
     <section class="stats-strip reveal-in">
@@ -969,17 +1115,14 @@ function renderPage(lead, recordId) {
     function switchMenuTab(event, categoryId) {
       const container = event.target.closest('.menu-showcase');
       
-      // Remove active from buttons
       container.querySelectorAll('.menu-tab-btn').forEach(btn => {
         btn.classList.remove('active');
       });
       
-      // Remove active from content sections
       container.querySelectorAll('.menu-content').forEach(sec => {
         sec.classList.remove('active');
       });
       
-      // Add active to current button & content section
       event.target.classList.add('active');
       container.querySelector('#' + categoryId).classList.add('active');
     }
@@ -998,7 +1141,6 @@ function renderPage(lead, recordId) {
       dots[slideIndex].classList.add('active');
     }
 
-    // Autoplay testimonials
     if (totalSlides > 1) {
       setInterval(() => {
         let next = (currentSlide + 1) % totalSlides;
@@ -1025,7 +1167,6 @@ function renderPage(lead, recordId) {
 function renderIndex(leads) {
   const heroImage = imageLibrary.cafe.hero;
   
-  // Calculate dashboard stats
   const totalLeads = leads.length;
   const highPriority = leads.filter(l => clean(l.Priority).toLowerCase() === 'high').length;
   const noWebsite = leads.filter(l => clean(l['Has Website?']).toLowerCase() === 'no').length;
@@ -1079,7 +1220,7 @@ function renderIndex(leads) {
       <div class="hero-copy reveal-in">
         <p class="eyebrow">Pune Cafe Outreach · Leads2026</p>
         <h1>20 Custom Coffee Demos</h1>
-        <p class="hero-text">A responsive glassmorphism directory of custom-crafted landing pages. Fully equipped with dynamic tabbed menu boards, auto-playing reviews, and live WhatsApp chatting links.</p>
+        <p class="hero-text">A responsive glassmorphism directory of custom-crafted landing pages. Fully equipped with 5 structurally unique layouts, chalkboard specials, brew guide tables, and ingredients selectors.</p>
       </div>
       <aside class="hero-panel reveal-in delay-1">
         <p class="eyebrow">Outreach Dashboard Metrics</p>
@@ -1100,7 +1241,7 @@ function renderIndex(leads) {
         </div>
         <div class="mini-pills">
           <span>Search & Filter Installed</span>
-          <span>Responsive Testing OK</span>
+          <span>5 Structural Layouts OK</span>
           <span>WhatsApp Trigger Active</span>
         </div>
       </aside>
@@ -1135,8 +1276,7 @@ function renderIndex(leads) {
         const location = clean(lead.City) || 'Pune';
         const idStr = clean(lead['#']);
         
-        // Map the correct filter category
-        const brand = customBranding[idStr] || { filterCategory: "specialty-coffee" };
+        const brand = customBranding[idStr] || { filterCategory: "specialty-coffee", layout: "minimalist" };
         
         return `
           <article class="portfolio-card reveal-in" data-name="${escapeHtml(name.toLowerCase())}" data-category="${escapeHtml(brand.filterCategory)}">
@@ -1146,7 +1286,7 @@ function renderIndex(leads) {
             </div>
             <h2>${escapeHtml(name)}</h2>
             <p class="category-loc">${escapeHtml(category)} · ${escapeHtml(location)}</p>
-            <p class="card-description">${escapeHtml(getPositioning(lead).headline)}</p>
+            <p class="card-description">${escapeHtml(getPositioning(lead).headline)} <strong style="color: var(--primary); text-transform: capitalize;">(${escapeHtml(brand.layout)} Style)</strong></p>
             <a class="button primary" href="sites/${escapeHtml(lead['Website Slug'])}/">Open responsive concept</a>
           </article>
         `;
@@ -1162,7 +1302,6 @@ function renderIndex(leads) {
     let activeFilter = 'all';
 
     function setFilter(event, filterVal) {
-      // Toggle button active state
       document.querySelectorAll('.filter-tab-btn').forEach(btn => btn.classList.remove('active'));
       event.target.classList.add('active');
       
@@ -1243,7 +1382,6 @@ function main() {
   for (const [index, lead] of leads.entries()) {
     const siteDir = path.join(distDir, 'sites', lead['Website Slug']);
     fs.mkdirSync(siteDir, { recursive: true });
-    // Pass correct Lead ID (Numbered 1 to 20)
     const recordId = clean(lead['#']);
     fs.writeFileSync(path.join(siteDir, 'index.html'), renderPage(lead, recordId));
   }
@@ -1261,7 +1399,7 @@ function main() {
   });
 
   fs.writeFileSync(csvPath, stringifyCsv(updatedRows));
-  console.log(`Generated ${leads.length} beautiful demo websites in ${path.relative(rootDir, distDir)}.`);
+  console.log(`Generated ${leads.length} beautiful structural demo websites in ${path.relative(rootDir, distDir)}.`);
   console.log(`Updated ${path.relative(rootDir, csvPath)} with live demo links.`);
 }
 
