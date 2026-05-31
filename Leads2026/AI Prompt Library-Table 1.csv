@@ -1,0 +1,59 @@
+🤖 AI PROMPT LIBRARY — Copy these into ChatGPT / Codex,,,,
+,,,,
+PROMPT 1 — Personalised Cold Email,,,,
+"You are a professional cold email copywriter. Write a personalised cold outreach email for a freelancer offering the following digital services:
+- AI Chatbot setup
+- WhatsApp Business automation
+- Google Business Profile creation
+- Landing page design
+- Social media management
+
+Target business details:
+- Business Name: [INSERT]
+- Type of business: [INSERT e.g. salon, restaurant, gym]
+- City: [INSERT]
+- Current online presence: No website, [has/no] social media
+
+Instructions:
+- Keep it under 150 words
+- Mention 1-2 specific pain points for their business type
+- Sound friendly and human, not salesy
+- End with one soft call to action (15-min call or WhatsApp reply)
+- No subject line needed, just the body",,,,
+,,,,
+PROMPT 2 — Generate 20 Leads by Category,,,,
+"Generate a list of 20 fictional but realistic local business leads for outreach. Each lead should be a small business that does NOT have a website. Format as a table with these columns:
+Business Name | Owner Name | Phone | Email | City | Country | Category | Brief Description | Why They Need Digital Services
+
+Business types to include: salons, restaurants, gyms, coaching centers, photographers, event planners.
+Mix of Indian cities (Pune, Mumbai, Delhi, Hyderabad, Jaipur) and 2-3 international cities.
+Make the contact details plausible but clearly fictional. Do not use real phone numbers or emails.",,,,
+,,,,
+PROMPT 3 — Follow-Up Email,,,,
+"Write a short, friendly follow-up email for a digital services freelancer who sent a cold email 1 week ago and got no response.
+
+Business: [Business Name] — [Type] in [City]
+Services offered: WhatsApp Business, Google Profile, Landing Page, AI Chatbot
+
+Keep it under 80 words. Reference the previous email briefly. Don't be pushy. Offer something of value (e.g. free mockup, free audit). One clear CTA.",,,,
+,,,,
+PROMPT 4 — Subject Line Generator,,,,
+"Generate 10 cold email subject lines for a freelancer offering digital services (websites, WhatsApp automation, Google profiles, AI chatbots) to small local businesses with no online presence.
+
+Rules:
+- Max 8 words each
+- Curiosity-driven or benefit-driven
+- No spam trigger words (free, guaranteed, urgent)
+- Mix of question-based and statement-based
+- Should work for restaurant, salon, gym, or general business",,,,
+,,,,
+PROMPT 5 — Objection Handler,,,,
+"A small business owner just replied to my cold email saying: ""[PASTE THEIR REPLY]""
+
+I offer: AI chatbots, WhatsApp Business, Google Profile, landing pages, social media management.
+
+Write a professional, warm 100-word reply that:
+1. Acknowledges their concern
+2. Addresses the objection directly
+3. Offers a low-commitment next step (free demo, free audit, 15-min call)
+4. Ends conversationally",,,,
