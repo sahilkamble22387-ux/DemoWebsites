@@ -129,7 +129,7 @@ export function HomePage() {
               className="border-white/40 text-white hover:bg-white/10 rounded-none px-8 py-6 text-base tracking-wide bg-transparent"
               size="lg"
             >
-              WhatsApp Zayed
+              WhatsApp Marcus
             </Button>
           </motion.div>
         </div>
@@ -179,10 +179,10 @@ export function HomePage() {
                 CURRENT MANDATES
               </Badge>
               <h2 className="font-serif text-3xl md:text-4xl text-[#1B1B1B] mb-4">
-                Properties Zayed Is Representing
+                Properties Marcus Is Representing
               </h2>
               <p className="text-[#7D8471] max-w-xl mx-auto">
-                A focused selection of Dubai homes personally managed by Zayed.
+                A focused selection of Dubai homes personally managed by Marcus.
               </p>
             </div>
           </SectionReveal>
@@ -264,7 +264,7 @@ export function HomePage() {
                 CLIENT WORDS
               </Badge>
               <h2 className="font-serif text-3xl md:text-4xl text-[#1B1B1B] mb-4">
-                What Zayed&apos;s Clients Say
+                What Marcus&apos;s Clients Say
               </h2>
               <p className="text-[#7D8471] max-w-xl mx-auto">
                 Calm advice, careful negotiation, and direct access from first call to final handover.
@@ -316,7 +316,7 @@ export function HomePage() {
                 className="bg-[#C8A96E] text-white hover:bg-[#B8955A] rounded-none px-10 py-6 text-base tracking-wide"
                 size="lg"
               >
-                Speak With Zayed
+                Speak With Marcus
                 <ArrowRight className="ml-2 size-4" />
               </Button>
             </div>

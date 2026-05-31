@@ -21,8 +21,8 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="mb-4">
-              <span className="font-serif text-2xl tracking-wide">Zayed </span>
-              <span className="font-serif text-2xl tracking-wide text-[#C8A96E]">Al Rashid</span>
+              <span className="font-serif text-2xl tracking-wide">Marcus </span>
+              <span className="font-serif text-2xl tracking-wide text-[#C8A96E]">Sterling</span>
             </div>
             <p className="text-white/60 text-sm leading-relaxed mb-6">
               Personal Dubai luxury real estate advisory across Palm Jumeirah, Downtown, Emirates Hills, Dubai Hills, DIFC, and Bluewaters.
@@ -88,7 +88,7 @@ export function Footer() {
           <div>
             <h4 className="font-serif text-lg mb-4">Newsletter</h4>
             <p className="text-white/60 text-sm mb-4">
-              Receive private market notes and new mandate alerts from Zayed.
+              Receive private market notes and new mandate alerts from Marcus.
             </p>
             <div className="flex gap-2">
               <Input
@@ -108,7 +108,7 @@ export function Footer() {
         <Separator className="my-10 bg-white/10" />
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-white/40 text-sm">
-          <p>&copy; {new Date().getFullYear()} Zayed Al Rashid. RERA Certified / License DXB-19834.</p>
+          <p>&copy; {new Date().getFullYear()} Marcus Sterling. RERA Certified / License DXB-19834.</p>
           <div className="flex items-center gap-6">
             <a href="#" className="hover:text-white/60 transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white/60 transition-colors">Terms of Service</a>

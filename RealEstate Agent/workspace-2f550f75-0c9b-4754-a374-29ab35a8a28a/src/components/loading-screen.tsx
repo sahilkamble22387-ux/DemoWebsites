@@ -52,7 +52,7 @@ export function LoadingScreen({ onComplete }: LoadingScreenProps) {
           >
             <Image
               src="/images/logo-agent.png"
-              alt="Zayed Al Rashid monogram"
+              alt="Marcus Sterling monogram"
               fill
               className="object-contain"
               priority
@@ -66,7 +66,7 @@ export function LoadingScreen({ onComplete }: LoadingScreenProps) {
             transition={{ duration: 0.6, delay: 0.5 }}
           >
             <h1 className="font-serif text-3xl md:text-4xl tracking-wider text-[#1B1B1B]">
-              Zayed Al Rashid
+              Marcus Sterling
             </h1>
             <p className="text-sm tracking-[0.3em] uppercase text-[#7D8471]">
               Dubai Luxury Real Estate

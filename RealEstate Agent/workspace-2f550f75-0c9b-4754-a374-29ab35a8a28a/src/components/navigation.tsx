@@ -51,14 +51,14 @@ export function Navigation() {
                 isTransparent ? 'text-white' : 'text-[#1B1B1B]'
               }`}
             >
-              Zayed
+              Marcus
             </span>
             <span
               className={`font-serif text-xl md:text-2xl tracking-wide transition-colors duration-300 ${
                 isTransparent ? 'text-[#C8A96E]' : 'text-[#C8A96E]'
               }`}
             >
-              Al Rashid
+              Sterling
             </span>
           </button>
 
@@ -121,8 +121,8 @@ export function Navigation() {
               <SheetContent side="right" className="w-80 bg-[#FAF8F5]">
                 <SheetHeader>
                   <SheetTitle className="font-serif text-xl tracking-wide text-left">
-                    <span className="text-[#1B1B1B]">Zayed </span>
-                    <span className="text-[#C8A96E]">Al Rashid</span>
+                    <span className="text-[#1B1B1B]">Marcus </span>
+                    <span className="text-[#C8A96E]">Sterling</span>
                   </SheetTitle>
                 </SheetHeader>
                 <div className="flex flex-col gap-1 mt-6">

@@ -14,15 +14,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Zayed Al Rashid | Dubai Luxury Real Estate",
-  description: "Personal luxury real estate advisory in Dubai by Zayed Al Rashid, Senior Property Consultant specializing in Palm Jumeirah, Downtown Dubai, Emirates Hills, Dubai Hills, DIFC, and Bluewaters.",
-  keywords: ["Dubai luxury real estate", "Zayed Al Rashid", "Palm Jumeirah", "Emirates Hills", "Dubai Hills", "off-plan Dubai", "real estate agent"],
-  authors: [{ name: "Zayed Al Rashid" }],
+  title: "Marcus Sterling | Dubai Luxury Real Estate",
+  description: "Personal luxury real estate advisory in Dubai by Marcus Sterling, Senior Property Consultant specializing in Palm Jumeirah, Downtown Dubai, Emirates Hills, Dubai Hills, DIFC, and Bluewaters.",
+  keywords: ["Dubai luxury real estate", "Marcus Sterling", "Palm Jumeirah", "Emirates Hills", "Dubai Hills", "off-plan Dubai", "real estate agent"],
+  authors: [{ name: "Marcus Sterling" }],
   icons: {
     icon: "/images/logo-agent.png",
   },
   openGraph: {
-    title: "Zayed Al Rashid | Dubai Luxury Real Estate",
+    title: "Marcus Sterling | Dubai Luxury Real Estate",
     description: "Your Vision. My Expertise. Dubai's Finest Properties.",
     type: "website",
   },

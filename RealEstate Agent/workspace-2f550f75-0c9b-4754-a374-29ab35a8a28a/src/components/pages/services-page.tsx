@@ -50,7 +50,7 @@ export function ServicesPage() {
               ADVISORY
             </Badge>
             <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl text-[#1B1B1B] mb-4">
-              How Zayed Works
+              How Marcus Works
             </h1>
             <p className="text-[#7D8471] max-w-xl text-lg">
               Personal, direct, and intentionally selective property advice for Dubai buyers, sellers, and investors.
@@ -137,14 +137,14 @@ export function ServicesPage() {
                 Ready to <span className="text-[#C8A96E]">Make a Move?</span>
               </h2>
               <p className="text-white/60 max-w-xl mx-auto mb-10 text-lg">
-                Talk to Zayed before the market, the launch, or the negotiation gets noisy.
+                Talk to Marcus before the market, the launch, or the negotiation gets noisy.
               </p>
               <Button
                 onClick={() => navigate('contact')}
                 className="bg-[#C8A96E] text-white hover:bg-[#B8955A] rounded-none px-10 py-6 text-base tracking-wide"
                 size="lg"
               >
-                Speak With Zayed
+                Speak With Marcus
                 <ArrowRight className="ml-2 size-4" />
               </Button>
             </div>

@@ -62,7 +62,7 @@ export function ContactPage() {
             transition={{ duration: 0.6 }}
           >
             <Badge className="mb-4 bg-[#C8A96E]/10 text-[#C8A96E] border-[#C8A96E]/20 rounded-none px-3 py-1 text-xs tracking-wider font-normal">
-              REACH ZAYED DIRECTLY
+              REACH MARCUS DIRECTLY
             </Badge>
             <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl text-[#1B1B1B] mb-4">
               Let&apos;s Talk Property
@@ -84,7 +84,7 @@ export function ContactPage() {
                 <CardContent className="p-8 md:p-10">
                   <h2 className="font-serif text-2xl text-[#1B1B1B] mb-2">Send an Enquiry</h2>
                   <p className="text-[#7D8471] text-sm mb-8">
-                    Share what you are trying to do and Zayed will respond directly.
+                    Share what you are trying to do and Marcus will respond directly.
                   </p>
 
                   {submitted ? (
@@ -99,7 +99,7 @@ export function ContactPage() {
                       </div>
                       <h3 className="font-serif text-xl text-[#1B1B1B] mb-2">Message Sent!</h3>
                       <p className="text-[#7D8471] text-sm">
-                        Thank you for reaching out. Zayed will be in touch soon.
+                        Thank you for reaching out. Marcus will be in touch soon.
                       </p>
                     </motion.div>
                   ) : (
@@ -181,7 +181,7 @@ export function ContactPage() {
                           name="message"
                           value={formData.message}
                           onChange={handleChange}
-                          placeholder="Tell Zayed what you're looking for..."
+                          placeholder="Tell Marcus what you're looking for..."
                           rows={5}
                           required
                           className="rounded-none border-[#E8E4DF] resize-none"
@@ -194,7 +194,7 @@ export function ContactPage() {
                         size="lg"
                       >
                         <Send className="mr-2 size-4" />
-                        Send to Zayed
+                        Send to Marcus
                       </Button>
                     </form>
                   )}

@@ -55,7 +55,7 @@ export function GalleryPage() {
               Gallery
             </h1>
             <p className="text-[#7D8471] max-w-xl text-lg">
-              A visual edit of the homes, interiors, and private views represented across Zayed&apos;s Dubai network.
+              A visual edit of the homes, interiors, and private views represented across Marcus&apos;s Dubai network.
             </p>
           </motion.div>
         </div>
@@ -105,7 +105,7 @@ export function GalleryPage() {
               <div className="flex items-center justify-center gap-2 mb-4">
                 <Instagram className="size-5 text-[#C8A96E]" />
                 <h2 className="font-serif text-3xl md:text-4xl text-[#1B1B1B]">
-                  Follow @zayedalrashid
+                  Follow @marcussterling
                 </h2>
               </div>
               <p className="text-[#7D8471] max-w-xl mx-auto">
@@ -154,7 +154,7 @@ export function GalleryPage() {
                 className="inline-flex items-center gap-2 text-[#C8A96E] hover:text-[#B8955A] transition-colors font-medium tracking-wide"
               >
                 <Instagram className="size-5" />
-                Follow Zayed on Instagram
+                Follow Marcus on Instagram
               </a>
             </div>
           </SectionReveal>

@@ -37,10 +37,10 @@ export function AboutPage() {
             transition={{ duration: 0.6 }}
           >
             <Badge className="mb-4 bg-[#C8A96E]/10 text-[#C8A96E] border-[#C8A96E]/20 rounded-none px-3 py-1 text-xs tracking-wider font-normal">
-              ABOUT ZAYED
+              ABOUT MARCUS
             </Badge>
             <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl text-[#1B1B1B] mb-4">
-              Meet Zayed Al Rashid
+              Meet Marcus Sterling
             </h1>
             <p className="text-[#7D8471] max-w-xl text-lg">
               Senior Property Consultant for Dubai&apos;s ultra-luxury residential and off-plan market.
@@ -93,7 +93,7 @@ export function AboutPage() {
                   <p className="text-[#1B1B1B]/70 italic leading-relaxed text-sm">
                     &ldquo;{agent.philosophy}&rdquo;
                   </p>
-                  <p className="text-[#C8A96E] text-sm mt-3 font-medium">— Zayed Al Rashid</p>
+                  <p className="text-[#C8A96E] text-sm mt-3 font-medium">— Marcus Sterling</p>
                 </div>
               </div>
             </SectionReveal>

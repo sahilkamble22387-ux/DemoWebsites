@@ -131,14 +131,14 @@ export const testimonials: Testimonial[] = [
     id: 1,
     name: 'James & Sophie T.',
     role: 'British Expats',
-    quote: 'Zayed found us a Palm villa before it reached the open market. Calm, precise, and completely transparent from viewing to transfer.',
+    quote: 'Marcus found us a Palm villa before it reached the open market. Calm, precise, and completely transparent from viewing to transfer.',
     avatar: 'JC',
   },
   {
     id: 2,
     name: 'Dmitri V.',
     role: 'Private Investor',
-    quote: 'As a foreign buyer, I needed someone who could explain the numbers without pressure. Zayed made the entire Dubai process feel simple.',
+    quote: 'As a foreign buyer, I needed someone who could explain the numbers without pressure. Marcus made the entire Dubai process feel simple.',
     avatar: 'SR',
   },
   {
@@ -160,7 +160,7 @@ export const services: Service[] = [
   {
     id: 2,
     title: 'Discreet Seller Representation',
-    description: 'Pricing, presentation, private buyer outreach, and negotiation managed by Zayed directly for owners who value control and discretion.',
+    description: 'Pricing, presentation, private buyer outreach, and negotiation managed by Marcus directly for owners who value control and discretion.',
     icon: 'trending-up',
   },
   {
@@ -205,10 +205,10 @@ export const stats = [
 ];
 
 export const agent = {
-  name: 'Zayed Al Rashid',
+  name: 'Marcus Sterling',
   title: 'Senior Property Consultant / Dubai Luxury Real Estate',
-  bio: 'Zayed Al Rashid advises private buyers, sellers, and investors across Dubai\'s most desirable addresses, with a particular focus on Palm Jumeirah, Downtown Dubai, Emirates Hills, Dubai Hills, DIFC, and Bluewaters Island.',
-  bio2: 'His work is intentionally personal. Every shortlist, viewing, negotiation, and handover is managed with direct access to Zayed, so clients receive clear judgment rather than agency noise.',
+  bio: 'Marcus Sterling advises private buyers, sellers, and investors across Dubai\'s most desirable addresses, with a particular focus on Palm Jumeirah, Downtown Dubai, Emirates Hills, Dubai Hills, DIFC, and Bluewaters Island.',
+  bio2: 'His work is intentionally personal. Every shortlist, viewing, negotiation, and handover is managed with direct access to Marcus, so clients receive clear judgment rather than agency noise.',
   credentials: [
     'RERA Certified Broker / License DXB-19834',
     'Top 1% Dubai Luxury Agent 2023',
@@ -229,7 +229,7 @@ export const contactInfo = {
   address: 'Business Bay Tower, Office 2204',
   city: 'Sheikh Zayed Road, Dubai, UAE',
   phone: '+971 50 123 4567',
-  email: 'zayed@alrashidproperty.ae',
+  email: 'marcus@sterlingestates.ae',
   hours: 'Sunday - Thursday: 9:00 AM - 7:00 PM GST',
   hoursSunday: 'Friday: 10:00 AM - 2:00 PM',
 };

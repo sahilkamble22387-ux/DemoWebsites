@@ -38,7 +38,7 @@ export function ListingsPage() {
               ACTIVE PORTFOLIO
             </Badge>
             <h1 className="font-serif text-3xl md:text-4xl lg:text-5xl text-[#1B1B1B] mb-4">
-              Properties Represented by Zayed
+              Properties Represented by Marcus
             </h1>
             <p className="text-[#7D8471] max-w-xl text-lg">
               Every listing is personally managed, commercially pressure-tested, and presented with clear next steps.
